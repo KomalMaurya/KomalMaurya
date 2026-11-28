@@ -26,20 +26,111 @@
   <img alt="Key Engineering Metrics" src="./assets/metrics-dark.svg" width="100%" />
 </picture>
 
+<br/><br/>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/about-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/about-light.svg" />
+  <img alt="About Komal Maurya" src="./assets/about-dark.svg" width="100%" />
+</picture>
+
 </div>
 
 <br/>
 
-### `01` · About Me
+### `01` · Tech Stack
 
-```ts
-const komal = {
-  education: "B.Tech CSE-AI @ IGDTUW (8.5 CGPA)",
-  focus: ["Competitive Programming", "Full-Stack Systems", "Applied AI / ML"],
-  highlights: {
-    leetcode: "1896 Rating (Top 4.61%) · 900+ problems solved",
-    iicpc: "Global Rank 2,430 / 13,000+ in Prelims",
-    openSource: "Top 3% (#888 / 27,000+) in GSSoC '24",
-  },
-  shipping: "400+ commits this year · always building something sharper",
-};
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/stack-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/stack-light.svg" />
+  <img alt="Tech Stack — Languages, Web & Systems, AI & Data Science" src="./assets/stack-dark.svg" width="100%" />
+</picture>
+
+</div>
+
+<br/>
+
+### `02` · Featured Work
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h4><a href="https://github.com/KomalMaurya/Wal-Map">Wal-Map</a> &nbsp;<code>AI · Full-Stack</code></h4>
+      <p>AI-powered retail expansion intelligence platform (Walmart Sparkathon) achieving <strong>92% validation accuracy</strong> and reducing decision-making time by <strong>35%</strong>.</p>
+      <sub><code>TypeScript</code> · <code>React</code> · <code>Flask</code> · <code>Scikit-learn</code></sub>
+    </td>
+    <td width="50%" valign="top">
+      <h4>DocTrack &nbsp;<code>Systems · Security</code></h4>
+      <p>Document management platform with granular <strong>role-based access control</strong>, cutting unauthorized access risks by <strong>40%</strong> and lowering latency by <strong>30%</strong>.</p>
+      <sub><code>Full-Stack</code> · <code>RBAC</code> · <code>Low Latency</code></sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h4><a href="https://github.com/KomalMaurya/IRCTC">IRCTC Backend</a> &nbsp;<code>Java · Concurrency</code></h4>
+      <p>High-concurrency railway reservation and management backend engineered in <strong>Java</strong> with real-time scheduling and thread-safe booking flows.</p>
+      <sub><code>Java</code> · <code>Concurrency</code> · <code>Scheduling</code></sub>
+    </td>
+    <td width="50%" valign="top">
+      <h4>ML-Capsule &nbsp;<code>Open Source · 460+ Stars</code></h4>
+      <p>Top contributor to a <strong>460+ star</strong> open-source ML repository; designed and shipped advanced <strong>R-based visualization modules</strong> for data workflows.</p>
+      <sub><code>R</code> · <code>Data Visualization</code> · <code>Open Source</code></sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h4>Postpartum Depression Detection &nbsp;<code>ML · Healthcare</code></h4>
+      <p>Predictive machine learning pipeline reaching <strong>92% accuracy</strong> and boosting model precision by <strong>12%</strong> through targeted feature engineering.</p>
+      <sub><code>Python</code> · <code>Scikit-learn</code> · <code>Feature Engineering</code></sub>
+    </td>
+    <td width="50%" valign="top">
+      <h4>NLP Grammar Tool &nbsp;<code>NLP · Web</code></h4>
+      <p>Real-time grammar and writing correction engine built with <strong>Flask</strong> and <strong>LanguageTool</strong> for instant, context-aware editing suggestions.</p>
+      <sub><code>Python</code> · <code>Flask</code> · <code>LanguageTool</code></sub>
+    </td>
+  </tr>
+</table>
+
+<br/>
+
+### `03` · Beyond the Code
+
+<div align="center">
+
+| **400+ Commits** | **100+ Collaborators** | **11+ Merged PRs** |
+| :---: | :---: | :---: |
+| Consistent shipping & rapid iteration over the past year | Worked alongside global contributors during GSSoC '24 | Improved UI/UX & engineering quality across 10+ repos |
+
+</div>
+
+<br/>
+
+### `04` · Live Analytics
+
+<div align="center">
+  <img src="https://github-readme-stats.shion.dev/api?username=KomalMaurya&theme=dark&hide_border=false&count_private=true" height="182px" alt="GitHub Stats" />
+  &nbsp;
+  <img src="https://streak-stats.demolab.com/?user=KomalMaurya&theme=dark&hide_border=false" height="182px" alt="Contribution Streak" />
+  <br/>
+  <img src="https://github-readme-stats.shion.dev/api/top-langs/?username=KomalMaurya&theme=dark&hide_border=false&layout=compact" height="165px" alt="Top Languages" />
+</div>
+
+<br/>
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/footer-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/footer-light.svg" />
+  <img alt="Building scalable systems and intelligent software" src="./assets/footer-dark.svg" width="100%" />
+</picture>
+
+<br/><br/>
+
+<a href="https://visitcount.itsvg.in">
+  <img src="https://komarev.com/ghpvc/?username=KomalMaurya&icon=0&color=0" alt="Profile Views" />
+</a>
+
+</div>

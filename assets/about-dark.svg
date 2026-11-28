@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 850 156" width="850" height="156" fill="none">
+  <style>
+    .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+    .mono { font-family: 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; }
+  </style>
+
+  <!-- Outer Card -->
+  <rect x="1" y="2" width="848" height="152" rx="16" fill="#0F1422" stroke="#242E44" stroke-width="1.2"/>
+
+  <!-- Left Column: Bio -->
+  <text x="26" y="30" class="mono" font-size="10.5" font-weight="600" fill="#A78BFA" letter-spacing="0.9">ABOUT ME</text>
+  <text x="26" y="60" class="sans" font-size="16" font-weight="700" fill="#F8FAFC">Turning algorithms &amp; AI into fast, scalable products.</text>
+  <text x="26" y="88" class="sans" font-size="13" fill="#94A3B8">B.Tech CSE-AI student at IGDTUW (8.5 CGPA) who loves solving hard</text>
+  <text x="26" y="108" class="sans" font-size="13" fill="#94A3B8">algorithmic problems, shipping full-stack systems, and contributing</text>
+  <text x="26" y="128" class="sans" font-size="13" fill="#94A3B8">to open-source software with 400+ commits shipped this year.</text>
+
+  <!-- Vertical Divider -->
+  <line x1="486" y1="24" x2="486" y2="132" stroke="#1E293B" stroke-width="1.2"/>
+
+  <!-- Right Column: Focus Areas -->
+  <text x="512" y="30" class="mono" font-size="10.5" font-weight="600" fill="#38BDF8" letter-spacing="0.9">CORE FOCUS</text>
+
+  <rect x="512" y="44" width="312" height="26" rx="8" fill="#182035" stroke="#2E3B59" stroke-width="1"/>
+  <circle cx="527" cy="57" r="3.5" fill="#A78BFA"/>
+  <text x="540" y="61.5" class="sans" font-size="12" font-weight="600" fill="#E2E8F0">Competitive Programming · 1896 LeetCode</text>
+
+  <rect x="512" y="78" width="312" height="26" rx="8" fill="#182035" stroke="#2E3B59" stroke-width="1"/>
+  <circle cx="527" cy="91" r="3.5" fill="#38BDF8"/>
+  <text x="540" y="95.5" class="sans" font-size="12" font-weight="600" fill="#E2E8F0">Full-Stack &amp; High-Concurrency Systems</text>
+
+  <rect x="512" y="112" width="312" height="26" rx="8" fill="#182035" stroke="#2E3B59" stroke-width="1"/>
+  <circle cx="527" cy="125" r="3.5" fill="#34D399"/>
+  <text x="540" y="129.5" class="sans" font-size="12" font-weight="600" fill="#E2E8F0">Applied AI / ML &amp; Open Source (Top 3%)</text>
+</svg>
