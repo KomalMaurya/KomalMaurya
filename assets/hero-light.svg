@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 850 260" width="850" height="260" fill="none">
+  <defs>
+    <linearGradient id="bg-light" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="55%" stop-color="#F8FAFC"/>
+      <stop offset="100%" stop-color="#EEF2FF"/>
+    </linearGradient>
+    <radialGradient id="orb1-l" cx="15%" cy="25%" r="45%">
+      <stop offset="0%" stop-color="#8B5CF6" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#8B5CF6" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="orb2-l" cx="88%" cy="78%" r="48%">
+      <stop offset="0%" stop-color="#0EA5E9" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#0EA5E9" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="name-grad-l" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0F172A"/>
+      <stop offset="58%" stop-color="#4F46E5"/>
+      <stop offset="100%" stop-color="#0284C7"/>
+    </linearGradient>
+    <linearGradient id="ring-grad-l" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#6366F1"/>
+      <stop offset="100%" stop-color="#0EA5E9"/>
+    </linearGradient>
+    <linearGradient id="border-grad-l" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#A5B4FC" stop-opacity="0.8"/>
+      <stop offset="50%" stop-color="#CBD5E1" stop-opacity="0.8"/>
+      <stop offset="100%" stop-color="#7DD3FC" stop-opacity="0.8"/>
+    </linearGradient>
+    <pattern id="dots-light" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#64748B" fill-opacity="0.18"/>
+    </pattern>
+    <clipPath id="card-clip-l">
+      <rect x="1" y="1" width="848" height="258" rx="20"/>
+    </clipPath>
+  </defs>
+
+  <style>
+    .font-sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+    .font-mono { font-family: 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; }
+    @keyframes pulseDot {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.35; }
+    }
+    @keyframes blink {
+      0%, 49% { opacity: 1; }
+      50%, 100% { opacity: 0; }
+    }
+    @keyframes spinSlow {
+      from { transform: rotate(0deg); }
+      to { transform: rotate(360deg); }
+    }
+    .pulse { animation: pulseDot 2.2s ease-in-out infinite; }
+    .cursor { animation: blink 1.1s steps(1) infinite; }
+    .orbit { transform-origin: 120px 130px; animation: spinSlow 24s linear infinite; }
+  </style>
+
+  <!-- Card Background -->
+  <g clip-path="url(#card-clip-l)">
+    <rect x="1" y="1" width="848" height="258" rx="20" fill="url(#bg-light)"/>
+    <rect x="1" y="1" width="848" height="258" rx="20" fill="url(#dots-light)"/>
+    <rect x="1" y="1" width="848" height="258" rx="20" fill="url(#orb1-l)"/>
+    <rect x="1" y="1" width="848" height="258" rx="20" fill="url(#orb2-l)"/>
+  </g>
+  <rect x="1" y="1" width="848" height="258" rx="20" stroke="url(#border-grad-l)" stroke-width="1.5"/>
+
+  <!-- Left Monogram Crest -->
+  <g>
+    <circle cx="120" cy="130" r="64" stroke="#6366F1" stroke-opacity="0.28" stroke-width="1.2" stroke-dasharray="5 6" class="orbit"/>
+    <circle cx="120" cy="130" r="52" fill="#FFFFFF" stroke="url(#ring-grad-l)" stroke-width="2"/>
+    <circle cx="120" cy="130" r="44" fill="#EEF2FF"/>
+    <text x="120" y="142" text-anchor="middle" class="font-sans" font-size="34" font-weight="700" letter-spacing="-1" fill="url(#name-grad-l)">KM</text>
+    <circle cx="174" cy="96" r="4" fill="#0EA5E9"/>
+    <circle cx="68" cy="168" r="3.5" fill="#6366F1"/>
+  </g>
+
+  <!-- Status Pill -->
+  <g>
+    <rect x="220" y="42" width="318" height="28" rx="14" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+    <circle cx="238" cy="56" r="4" fill="#10B981" class="pulse"/>
+    <text x="252" y="60.5" class="font-mono" font-size="11.5" font-weight="600" fill="#475569" letter-spacing="0.4">B.TECH CSE-AI @ IGDTUW · OPEN TO BUILD</text>
+  </g>
+
+  <!-- Main Heading -->
+  <text x="220" y="122" class="font-sans" font-size="44" font-weight="800" letter-spacing="-1.2" fill="url(#name-grad-l)">Komal Maurya</text>
+
+  <!-- Subtitle -->
+  <text x="220" y="156" class="font-sans" font-size="17" font-weight="500" fill="#475569">Competitive Programmer  ·  Full-Stack &amp; AI Engineer</text>
+
+  <!-- Terminal Bar -->
+  <g>
+    <rect x="220" y="178" width="585" height="40" rx="10" fill="#FFFFFF" fill-opacity="0.92" stroke="#CBD5E1" stroke-width="1"/>
+    <text x="236" y="202.5" class="font-mono" font-size="12.5" font-weight="600" fill="#4F46E5">~/komal</text>
+    <text x="296" y="202.5" class="font-mono" font-size="12.5" fill="#94A3B8">$</text>
+    <text x="312" y="202.5" class="font-mono" font-size="12.5" fill="#1E293B">1896 LeetCode (Top 4.6%) · Top 3% GSSoC '24 · 400+ commits</text>
+    <rect x="774" y="191" width="7" height="15" rx="1.5" fill="#0284C7" class="cursor"/>
+  </g>
+</svg>

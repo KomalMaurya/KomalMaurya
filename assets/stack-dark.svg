@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 850 186" width="850" height="186" fill="none">
+  <style>
+    .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+    .mono { font-family: 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; }
+  </style>
+
+  <!-- Card 1: Languages -->
+  <rect x="1" y="2" width="272" height="182" rx="14" fill="#0F1422" stroke="#242E44" stroke-width="1.2"/>
+  <text x="20" y="28" class="mono" font-size="10.5" font-weight="600" fill="#A78BFA" letter-spacing="0.9">LANGUAGES</text>
+  <line x1="20" y1="38" x2="253" y2="38" stroke="#1E293B" stroke-width="1"/>
+
+  <rect x="20" y="52" width="66" height="28" rx="8" fill="#182035" stroke="#2E3B59" stroke-width="1"/>
+  <circle cx="33" cy="66" r="3.5" fill="#60A5FA"/>
+  <text x="44" y="70" class="sans" font-size="12" font-weight="600" fill="#E2E8F0">C++</text>
+
+  <rect x="94" y="52" width="68" height="28" rx="8" fill="#182035" stroke="#2E3B59" stroke-width="1"/>
+  <circle cx="107" cy="66" r="3.5" fill="#FB923C"/>
+  <text x="118" y="70" class="sans" font-size="12" font-weight="600" fill="#E2E8F0">Java</text>
+
+  <rect x="170" y="52" width="82" height="28" rx="8" fill="#182035" stroke="#2E3B59" stroke-width="1"/>
+  <circle cx="183" cy="66" r="3.5" fill="#FACC15"/>
+  <text x="194" y="70" class="sans" font-size="12" font-weight="600" fill="#E2E8F0">Python</text>
+
+  <rect x="20" y="90" width="106" height="28" rx="8" fill="#182035" stroke="#2E3B59" stroke-width="1"/>
+  <circle cx="33" cy="104" r="3.5" fill="#38BDF8"/>
+  <text x="44" y="108" class="sans" font-size="12" font-weight="600" fill="#E2E8F0">TypeScript</text>
+
+  <rect x="134" y="90" width="104" height="28" rx="8" fill="#182035" stroke="#2E3B59" stroke-width="1"/>
+  <circle cx="147" cy="104" r="3.5" fill="#FDE047"/>
+  <text x="158" y="108" class="sans" font-size="12" font-weight="600" fill="#E2E8F0">JavaScript</text>
+
+  <rect x="20" y="128" width="52" height="28" rx="8" fill="#182035" stroke="#2E3B59" stroke-width="1"/>
+  <circle cx="33" cy="142" r="3.5" fill="#A78BFA"/>
+  <text x="44" y="146" class="sans" font-size="12" font-weight="600" fill="#E2E8F0">R</text>
+
+  <!-- Card 2: Web & Systems -->
+  <rect x="289" y="2" width="272" height="182" rx="14" fill="#0F1422" stroke="#242E44" stroke-width="1.2"/>
+  <text x="308" y="28" class="mono" font-size="10.5" font-weight="600" fill="#38BDF8" letter-spacing="0.9">WEB &amp; SYSTEMS</text>
+  <line x1="308" y1="38" x2="541" y2="38" stroke="#1E293B" stroke-width="1"/>
+
+  <rect x="308" y="52" width="76" height="28" rx="8" fill="#182035" stroke="#2E3B59" stroke-width="1"/>
+  <circle cx="321" cy="66" r="3.5" fill="#38BDF8"/>
+  <text x="332" y="70" class="sans" font-size="12" font-weight="600" fill="#E2E8F0">React</text>
+
+  <rect x="392" y="52" width="120" height="28" rx="8" fill="#182035" stroke="#2E3B59" stroke-width="1"/>
+  <circle cx="405" cy="66" r="3.5" fill="#2DD4BF"/>
+  <text x="416" y="70" class="sans" font-size="12" font-weight="600" fill="#E2E8F0">Tailwind CSS</text>
+
+  <rect x="308" y="90" width="98" height="28" rx="8" fill="#182035" stroke="#2E3B59" stroke-width="1"/>
+  <circle cx="321" cy="104" r="3.5" fill="#4ADE80"/>
+  <text x="332" y="108" class="sans" font-size="12" font-weight="600" fill="#E2E8F0">MongoDB</text>
+
+  <rect x="414" y="90" width="98" height="28" rx="8" fill="#182035" stroke="#2E3B59" stroke-width="1"/>
+  <circle cx="427" cy="104" r="3.5" fill="#34D399"/>
+  <text x="438" y="108" class="sans" font-size="12" font-weight="600" fill="#E2E8F0">Supabase</text>
+
+  <rect x="308" y="128" width="74" height="28" rx="8" fill="#182035" stroke="#2E3B59" stroke-width="1"/>
+  <circle cx="321" cy="142" r="3.5" fill="#E2E8F0"/>
+  <text x="332" y="146" class="sans" font-size="12" font-weight="600" fill="#E2E8F0">Flask</text>
+
+  <!-- Card 3: AI & Data Science -->
+  <rect x="577" y="2" width="272" height="182" rx="14" fill="#0F1422" stroke="#242E44" stroke-width="1.2"/>
+  <text x="596" y="28" class="mono" font-size="10.5" font-weight="600" fill="#34D399" letter-spacing="0.9">AI &amp; DATA SCIENCE</text>
+  <line x1="596" y1="38" x2="829" y2="38" stroke="#1E293B" stroke-width="1"/>
+
+  <rect x="596" y="52" width="92" height="28" rx="8" fill="#182035" stroke="#2E3B59" stroke-width="1"/>
+  <circle cx="609" cy="66" r="3.5" fill="#F87171"/>
+  <text x="620" y="70" class="sans" font-size="12" font-weight="600" fill="#E2E8F0">PyTorch</text>
+
+  <rect x="696" y="52" width="114" height="28" rx="8" fill="#182035" stroke="#2E3B59" stroke-width="1"/>
+  <circle cx="709" cy="66" r="3.5" fill="#FB923C"/>
+  <text x="720" y="70" class="sans" font-size="12" font-weight="600" fill="#E2E8F0">TensorFlow</text>
+
+  <rect x="596" y="90" width="114" height="28" rx="8" fill="#182035" stroke="#2E3B59" stroke-width="1"/>
+  <circle cx="609" cy="104" r="3.5" fill="#FBBF24"/>
+  <text x="620" y="108" class="sans" font-size="12" font-weight="600" fill="#E2E8F0">Scikit-learn</text>
+
+  <rect x="718" y="90" width="88" height="28" rx="8" fill="#182035" stroke="#2E3B59" stroke-width="1"/>
+  <circle cx="731" cy="104" r="3.5" fill="#38BDF8"/>
+  <text x="742" y="108" class="sans" font-size="12" font-weight="600" fill="#E2E8F0">NumPy</text>
+
+  <rect x="596" y="128" width="88" height="28" rx="8" fill="#182035" stroke="#2E3B59" stroke-width="1"/>
+  <circle cx="609" cy="142" r="3.5" fill="#A78BFA"/>
+  <text x="620" y="146" class="sans" font-size="12" font-weight="600" fill="#E2E8F0">Pandas</text>
+</svg>

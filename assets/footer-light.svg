@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 850 86" width="850" height="86" fill="none">
+  <defs>
+    <linearGradient id="wave-l1" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#6366F1" stop-opacity="0.18"/>
+      <stop offset="50%" stop-color="#0EA5E9" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#10B981" stop-opacity="0.18"/>
+    </linearGradient>
+    <linearGradient id="wave-l2" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#818CF8" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0.32"/>
+    </linearGradient>
+    <clipPath id="footer-clip-l">
+      <rect x="1" y="1" width="848" height="84" rx="16"/>
+    </clipPath>
+  </defs>
+  <style>
+    .mono { font-family: 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; }
+  </style>
+  <g clip-path="url(#footer-clip-l)">
+    <rect x="1" y="1" width="848" height="84" rx="16" fill="#F8FAFC"/>
+    <path d="M0 62 Q 212 48 425 62 T 850 62 L 850 86 L 0 86 Z" fill="url(#wave-l1)"/>
+    <path d="M0 70 Q 212 82 425 66 T 850 70 L 850 86 L 0 86 Z" fill="url(#wave-l2)"/>
+  </g>
+  <rect x="1" y="1" width="848" height="84" rx="16" stroke="#E2E8F0" stroke-width="1.2"/>
+  <text x="425" y="36" text-anchor="middle" class="mono" font-size="12.5" fill="#334155" letter-spacing="0.4">Building scalable systems &amp; intelligent software · Always open to great ideas</text>
+</svg>
