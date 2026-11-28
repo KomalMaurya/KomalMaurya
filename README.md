@@ -119,34 +119,14 @@
 
 <div align="center">
 
-<table>
-  <tr>
-    <td width="50%" align="center" valign="top">
-      <a href="https://codeforces.com/profile/KomalMaurya">
-        <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://codeforces-stats-vlx.vercel.app/api/graph?username=KomalMaurya&theme=tokyonight" />
-          <source media="(prefers-color-scheme: light)" srcset="https://codeforces-stats-vlx.vercel.app/api/graph?username=KomalMaurya&theme=default" />
-          <img alt="Codeforces Rating Graph — KomalMaurya" src="https://codeforces-stats-vlx.vercel.app/api/graph?username=KomalMaurya&theme=tokyonight" width="100%" />
-        </picture>
-      </a>
-      <br/>
-      <sub><a href="https://codeforces.com/profile/KomalMaurya"><strong>Codeforces</strong> · <code>@KomalMaurya</code></a></sub>
-    </td>
-    <td width="50%" align="center" valign="top">
-      <a href="https://leetcode.com/u/komuishappy/">
-        <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://leetcard.jacoblin.cool/komuishappy?ext=contest&font=Inter&border=1&radius=14&colors=0F1422,242E44,F8FAFC,94A3B8,A78BFA,34D399,38BDF8,F472B6" />
-          <source media="(prefers-color-scheme: light)" srcset="https://leetcard.jacoblin.cool/komuishappy?ext=contest&font=Inter&border=1&radius=14&colors=FFFFFF,E2E8F0,0F172A,475569,6366F1,059669,0284C7,DB2777" />
-          <img alt="LeetCode Contest Rating Graph — komuishappy" src="https://leetcard.jacoblin.cool/komuishappy?ext=contest&font=Inter&border=1&radius=14&colors=0F1422,242E44,F8FAFC,94A3B8,A78BFA,34D399,38BDF8,F472B6" width="100%" />
-        </picture>
-      </a>
-      <br/>
-      <sub><a href="https://leetcode.com/u/komuishappy/"><strong>LeetCode</strong> · <code>@komuishappy</code></a></sub>
-    </td>
-  </tr>
-</table>
+| Platform | Profile | Highlights |
+| :--- | :--- | :--- |
+| **Codolio** | [`@Overlord98`](https://codolio.com/profile/Overlord98) | All-in-one DSA & competitive programming profile |
+| **LeetCode** | [`@komuishappy`](https://leetcode.com/u/komuishappy/) | **1902** Rating · **900+** Solved |
+| **Codeforces** | [`@KomalMaurya`](https://codeforces.com/profile/KomalMaurya) | Competitive programming profile |
 
 </div>
+
 
 <br/>
 
