@@ -13,6 +13,14 @@
     <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
   </a>
   &nbsp;
+  <a href="https://codeforces.com/profile/KomalMaurya">
+    <img src="https://img.shields.io/badge/Codeforces-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white" alt="Codeforces" />
+  </a>
+  &nbsp;
+  <a href="https://leetcode.com/u/komuishappy/">
+    <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode" />
+  </a>
+  &nbsp;
   <a href="mailto:komalmauryatech@gmail.com">
     <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
@@ -107,7 +115,42 @@
 
 <br/>
 
-### `04` · Live Analytics
+### `04` · Competitive Programming
+
+<div align="center">
+
+<table>
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <a href="https://codeforces.com/profile/KomalMaurya">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="https://codeforces-stats-vlx.vercel.app/api/graph?username=KomalMaurya&theme=tokyonight" />
+          <source media="(prefers-color-scheme: light)" srcset="https://codeforces-stats-vlx.vercel.app/api/graph?username=KomalMaurya&theme=default" />
+          <img alt="Codeforces Rating Graph — KomalMaurya" src="https://codeforces-stats-vlx.vercel.app/api/graph?username=KomalMaurya&theme=tokyonight" width="100%" />
+        </picture>
+      </a>
+      <br/>
+      <sub><a href="https://codeforces.com/profile/KomalMaurya"><strong>Codeforces</strong> · <code>@KomalMaurya</code></a></sub>
+    </td>
+    <td width="50%" align="center" valign="top">
+      <a href="https://leetcode.com/u/komuishappy/">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="https://leetcard.jacoblin.cool/komuishappy?ext=contest&font=Inter&border=1&radius=14&colors=0F1422,242E44,F8FAFC,94A3B8,A78BFA,34D399,38BDF8,F472B6" />
+          <source media="(prefers-color-scheme: light)" srcset="https://leetcard.jacoblin.cool/komuishappy?ext=contest&font=Inter&border=1&radius=14&colors=FFFFFF,E2E8F0,0F172A,475569,6366F1,059669,0284C7,DB2777" />
+          <img alt="LeetCode Contest Rating Graph — komuishappy" src="https://leetcard.jacoblin.cool/komuishappy?ext=contest&font=Inter&border=1&radius=14&colors=0F1422,242E44,F8FAFC,94A3B8,A78BFA,34D399,38BDF8,F472B6" width="100%" />
+        </picture>
+      </a>
+      <br/>
+      <sub><a href="https://leetcode.com/u/komuishappy/"><strong>LeetCode</strong> · <code>@komuishappy</code></a></sub>
+    </td>
+  </tr>
+</table>
+
+</div>
+
+<br/>
+
+### `05` · Live Analytics
 
 <div align="center">
   <img src="https://github-readme-stats.shion.dev/api?username=KomalMaurya&theme=dark&hide_border=false&count_private=true" height="182px" alt="GitHub Stats" />
@@ -119,18 +162,3 @@
 
 <br/>
 
-<div align="center">
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/footer-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./assets/footer-light.svg" />
-  <img alt="Building scalable systems and intelligent software" src="./assets/footer-dark.svg" width="100%" />
-</picture>
-
-<br/><br/>
-
-<a href="https://visitcount.itsvg.in">
-  <img src="https://komarev.com/ghpvc/?username=KomalMaurya&icon=0&color=0" alt="Profile Views" />
-</a>
-
-</div>
